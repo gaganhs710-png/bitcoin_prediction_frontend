@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 const configuredApiUrl = import.meta.env.VITE_API_URL;
 const API_URL =
   !configuredApiUrl || configuredApiUrl.includes("your-hf-space-url")
-    ? "http://localhost:7860"
+    ? "https://gagan20041234-bitcoin-prediction-backend.hf.space"
     : configuredApiUrl;
 
 const modelOrder = [
